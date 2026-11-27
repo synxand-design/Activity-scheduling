@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Activity Scheduler</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <span class="brand">Activity Scheduler</span>
+    <nav class="tabs" id="tabs" aria-label="Sections">
+      <button class="tab" data-act="nav" data-view="today">Today</button>
+      <button class="tab" data-act="nav" data-view="calendar">Calendar</button>
+      <button class="tab" data-act="nav" data-view="week">Week</button>
+      <button class="tab" data-act="nav" data-view="activities">Activities</button>
+      <button class="tab" data-act="nav" data-view="log">Log time</button>
+      <button class="tab" data-act="nav" data-view="insights">Insights</button>
+      <button class="tab" data-act="nav" data-view="profile">My profile</button>
+      <button class="tab" data-act="nav" data-view="admin-login">Admin</button>
+    </nav>
+  </div>
+</header>
+
+<div class="timerbar" id="timerbar" hidden></div>
+<main class="wrap" id="main"></main>
+
+<!-- Scripts: order matters (each file builds on the previous ones) -->
+<script src="js/utils.js"></script>
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/views.js"></script>
+<script src="js/extras.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
